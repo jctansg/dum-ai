@@ -1,0 +1,18 @@
+{
+  "name": "Dum AI",
+  "short_name": "Dum",
+  "description": "Dum (dam), the draughts of Singapore and Malaysia: men step forward, crowned pieces fly along the diagonals, and every capture is compulsory — miss one and that piece is forfeit. Play against any OpenAI-compatible model or the built-in engine.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5eddf",
+  "theme_color": "#8a4a22",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
